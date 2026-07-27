@@ -1,1 +1,0 @@
-# bootcamp-sem-2
